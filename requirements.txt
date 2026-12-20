@@ -1,0 +1,14 @@
+streamlit
+streamlit-ace
+google-genai
+python-dotenv
+pylint
+scikit-learn
+pandas
+numpy
+joblib
+bandit
+radon
+pytest
+requests
+reportlab
